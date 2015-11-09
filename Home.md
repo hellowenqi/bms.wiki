@@ -14,3 +14,5 @@ Visit [Daring Fireball][] for more information.
 ##强调
 _single underscores_
 **double asterisks**
+##代码
+Use the `printf()` function.

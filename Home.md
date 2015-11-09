@@ -11,3 +11,5 @@ this is a ref link [an example][id]reference-style link.
 ###隐式链接-链接文字
 Visit [Daring Fireball][] for more information.
 [Daring Fireball]: http://baidu.com
+##强调
+**double asterisks**

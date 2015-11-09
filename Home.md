@@ -10,4 +10,4 @@ this is a ref link [an example][id]reference-style link.
 [id]: http://baidu.com "百度"
 ###隐式链接-链接文字
 Visit [Daring Fireball][] for more information.
-[Daring Fireball]： http://baidu.com
+[Daring Fireball]: http://baidu.com

@@ -12,4 +12,5 @@ this is a ref link [an example][id]reference-style link.
 Visit [Daring Fireball][] for more information.
 [Daring Fireball]: http://baidu.com
 ##强调
+_single underscores_
 **double asterisks**

@@ -16,3 +16,6 @@ _single underscores_
 **double asterisks**
 ##代码
 Use the `printf()` function.
+
+##图片
+![picture](http://www.microchip.com/_images/picmicrocontrollers/PIC-MCU-Chip.png "copy")

@@ -3,3 +3,5 @@
     </div>
 ***
 #几号
+##链接
+This is [an example](http://example.com/ "Title") inline link.

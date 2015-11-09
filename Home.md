@@ -8,3 +8,6 @@ This is [an example](http://example.com/ "Title") inline link.
 ##参考链接
 this is a ref link [an example][id]reference-style link.
 [id]: http://baidu.com "百度"
+###隐式链接-链接文字
+Visit [Daring Fireball][] for more information.
+[Daring Fireball]： http://baidu.com
